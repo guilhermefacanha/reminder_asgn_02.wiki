@@ -8,14 +8,15 @@
 
 **Assignments:**
 * Implement methods and functionalities for business logic.
-* Implement methods and functionalities for data retrieval.c.Implement methods and functionalities for data persist.
+* Implement methods and functionalities for data retrieval.
+* Implement methods and functionalities for data persist.
 
 **João Vitor Wilke Silva #300278748**
 
 **Role:** Frontend Developer 
 
 **Assignments:** 
-* Implement web pages.
+* Implement user interface.
 * Implement methods and functionalities for user interactions.
 * Implement methods and functionalities for backend methods integration.
 
@@ -27,3 +28,4 @@
 * Implement database design.
 * Produce documentation.
 * Perform functional tests on the system.
+
