@@ -1,4 +1,4 @@
- Iteration 1:
+** Iteration 1:**
 
    1) create database environment
    2) define and design GUI interface
