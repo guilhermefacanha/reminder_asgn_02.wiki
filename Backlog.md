@@ -1,4 +1,4 @@
-** Iteration 1:**
+Iteration 1:
 
  1) Create 2 use cases 
     * Register
