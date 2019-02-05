@@ -10,7 +10,7 @@
 
 
 
-**2. Having 2/3: 1 ratio of errors to defects. the project team has to be able to identify xx errors out of xx possible defects. **
+2. Having 2/3: 1 ratio of errors to defects. the project team has to be able to identify xx errors out of xx possible defects.
 
    * Metric      :  Amount of erros vs amount of defects
 
