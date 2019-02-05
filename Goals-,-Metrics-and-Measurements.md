@@ -20,7 +20,6 @@
 
 
    ps.: An error is a bug that will be discovered and handled before the software is released
-
         An defect is a bug that will be discovered and handled after the software is released
 
 
