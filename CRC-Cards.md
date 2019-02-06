@@ -10,5 +10,7 @@
 
   Add, modify FirstName, LastName, Email and Password
   Enable or disable the student/user
+
+  Collaborator:  Student/User
   
   
