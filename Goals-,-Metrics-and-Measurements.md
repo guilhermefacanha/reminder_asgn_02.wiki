@@ -1,21 +1,21 @@
 **_# GOALS_**
   
-**1. Every resting end point has an average response time lower than  5000ms**
+**1. Average response time lower than 5000ms**
 
-   * Metric      : Response time for resting end points. 
+   * Metric      : Average response time. 
 
-   * Measurement : Average response time for resting end points. 
+   * Measurement : Total time in seconds that the user  send a request and get a response divided by 5 requests.
 
-   * Method/Tools: 
+   * Method/Tools: Functional testing
 
 
-**2. Having 2/3: 1 ratio of errors to defects. the project team has to be able to identify xx errors out of xx possible defects.**
+**2. Ratio of errors to defects. The project team has to be able to identify 50 errors out of 60 possible defects.**
 
-   * Metric      :  Amount of erros vs amount of defects
+   * Metric      :  Amount of errors vs amount of defects
 
    * Measurement :  Total number of errors and total number of defects that occurred in one sprint 
 
-   * Method/Tools:
+   * Method/Tools:  Github
 
 
    ps.: An error is a bug that will be discovered and handled before the software is released.
@@ -29,5 +29,5 @@
 
    * Measurement : Comparing scheduled tasks vs completed tasks
 
-   * Method/Tools:
+   * Method/Tools: KanBan
 
