@@ -6,7 +6,7 @@
 
   **Description:** 
 
-  The user class manipulates all the information related to Student/User. 
+  The user class manipulates all the information related to User/Student. 
 
   **Responsibility:**
 
@@ -16,6 +16,6 @@
 
   **Collaborator:**  
 
-  Student/User
+  Student/UserType
   
   
