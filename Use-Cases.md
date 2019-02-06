@@ -29,6 +29,8 @@ The architecture of the system must be available such as basic interfaces, datab
 
 **Priority:** High, it is a primary function of the application
 
+**Channel to actor:** Browser and internet connection
+
 **When available**: First Sprint
 
 
@@ -55,5 +57,7 @@ The register component must be available.
   and then allows the Student enters into the application.
 
 **Priority:** High, it is a primary function of the application
+
+**Channel to actor:** Browser and internet connection
 
 **When available:** First Sprint
