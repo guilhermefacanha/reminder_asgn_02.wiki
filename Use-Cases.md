@@ -33,6 +33,7 @@ The architecture of the system must be available such as basic interfaces, datab
 
 **When available**: First Sprint
 
+----------------------------------------------------------------------------------------
 
 **Use case Authenticate/Login**
 
