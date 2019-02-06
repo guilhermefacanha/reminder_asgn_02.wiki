@@ -27,9 +27,9 @@ The architecture of the system must be available such as basic interfaces, datab
 7) the application complete the registration process after doing all the validations 
   and then allows the Student logs onto the application. 
 
-Priority: High, it is a primary function of the application
+**Priority:** High, it is a primary function of the application
 
-When available: First Sprint
+**When available**: First Sprint
 
 
 **Use case Authenticate/Login**
@@ -54,6 +54,6 @@ The register component must be available.
 5) the application complete the authentication process after doing all the validations 
   and then allows the Student enters into the application.
 
-Priority: High, it is a primary function of the application
+**Priority:** High, it is a primary function of the application
 
-When available: First Sprint
+**When available:** First Sprint
