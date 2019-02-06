@@ -29,5 +29,5 @@
 
    * Measurement : Comparing scheduled tasks vs completed tasks
 
-   * Method/Tools: KanBan
+   * Method/Tools: Kanban
 
