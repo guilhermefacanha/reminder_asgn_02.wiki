@@ -35,6 +35,9 @@ The architecture of the system must be available such as basic interfaces, datab
 
 **When available**: First Sprint
 
+**Prototype:** 
+![Login Screen](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs/Login%20Screen.png)
+
 ----------------------------------------------------------------------------------------
 
 **Use case Authenticate/Login**
@@ -65,5 +68,7 @@ The register component must be available.
 
 **When available:** First Sprint
 
+**Prototype:** 
+![Register Screen](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs/Register%20Screen.png)
 
 PS.: The graphical representation of the use cases are stored in https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs 
