@@ -2,24 +2,14 @@
 
 **Iteration 1:**
 
-* CLASS: User
-
-  **Description:** 
-
-  The user class manipulates all the information related to User/Student. 
-
-  **Responsibility:**
-
-  Add, modify FirstName, LastName, 
-
-  Add, Modify, validate Email 
-
-  Add, modify, validate Password and Confirm password
-  
-  Enable or disable the student/user
-
-  **Collaborator:**  
-
-  Student/UserType
+| **Class User**    | |
+| ---------- | ---------- |
+| **Description** | The user class manipulates all the information related to User |
+|     |    |
+| **Responsibility** | **Collaborator** |
+|  Add, modify User attributes | User Type |
+|  Validate Email for unique constraint | |
+|  Register New Student Type User | |
+|  Validate Login  | |
   
   
