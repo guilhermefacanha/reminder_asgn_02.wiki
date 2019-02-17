@@ -16,7 +16,7 @@
 
 **Iteration 2:**
 
-| **Class Course**    |
+| **Class Course**    ||
 | ---------- | ---------- |
 | **Description** | The course class manipulates all the information related to Course|
 |     |    |
@@ -24,7 +24,7 @@
 |  Add, modify, delete and read Course attributes | Event |
 |  Ensure a course is attached to a User | |
 
-| **Class Event**     |
+| **Class Event**     ||
 | ---------- | ---------- |
 | **Description** | The event class manipulates all the information related to Event|
 |     |    |
