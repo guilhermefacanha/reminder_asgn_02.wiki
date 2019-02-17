@@ -12,4 +12,16 @@
 |  Register New Student Type User | |
 |  Validate Login  | |
   
+
+
+**Iteration 2:**
+
+| **Class Course**    | |
+| ---------- | ---------- |
+| **Description** | The course class manipulates all the information related to Course|
+|     |    |
+| **Responsibility** | **Collaborator** |
+|  Add, modify, delete and read Course attributes | Event |
+|  Ensure a course is attached to a User | |
+
   
