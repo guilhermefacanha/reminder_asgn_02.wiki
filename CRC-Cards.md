@@ -16,12 +16,20 @@
 
 **Iteration 2:**
 
-| **Class Course**    | |
+| **Class Course**    |
 | ---------- | ---------- |
 | **Description** | The course class manipulates all the information related to Course|
 |     |    |
 | **Responsibility** | **Collaborator** |
 |  Add, modify, delete and read Course attributes | Event |
 |  Ensure a course is attached to a User | |
+
+| **Class Event**     |
+| ---------- | ---------- |
+| **Description** | The event class manipulates all the information related to Event|
+|     |    |
+| **Responsibility** | **Collaborator** |
+|  Add, modify, delete and read Event attributes | EventType and Course |
+|  Ensure an Event is attached to a Course, and thus, a User | |
 
   
