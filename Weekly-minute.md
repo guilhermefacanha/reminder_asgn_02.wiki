@@ -10,6 +10,7 @@
 |  1 | Weekly´s  Objectives|
 |   | Create Use cases documentation|
 |   | Code Event class|
+|   | Code Course class|
 |   | |
 |  2 |  Obstacles|
 |   | |
