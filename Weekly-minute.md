@@ -1,1 +1,1 @@
-Weekly Minute
+**Weekly Minute**
