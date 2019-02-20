@@ -16,8 +16,25 @@
 |   | |
 |   | |
 |  3 | Coming weeks objectives|
+|   | Design course and event screen |
+|   | |
+
+| **Date**    | Fev 20, 2019 |
+| ---------- | ---------- |
+| **Location** | Douglas College |
+|     |    |
+| **Present** | **joao , Guilherme, Marla** |
+|  1 | Weekly´s  Objectives|
+|   | refine Code Event class|
+|   | refine Code Course class|
+|   | code EventType|
+|   | |
+|  2 |  Obstacles|
 |   | |
 |   | |
+|  3 | Coming weeks objectives|
+|   | create contrains in the database |
+|   | Design course and event screen|
 
 
 
