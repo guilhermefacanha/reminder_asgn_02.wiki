@@ -71,4 +71,57 @@ The register component must be available.
 **Prototype:** 
 ![Register Screen](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs/Register%20Screen.png)
 
+----------------------------------------------------------------------------------------------------
+
+**Iteration 2**
+
+**Use case Course**
+
+**Primary actor:** 
+Student/User
+
+**The goal in context:** The student/user is able to Add, Edit or Delete the course information in the reminder application
+
+**Preconditions:** The architecture of the system must be available such as basic interfaces, database.
+               The User component must be available
+
+**Scenario:**
+
+1) the student/user accesses the reminder application on the internet.
+2) the student/user executes all the steps to Authenticate/Login into the reminder application.
+3) the application shows automatically the Username that is log in
+4) the student/user chooses the option hovering the mouse over the option wanted and then click on it.   
+5) the student/user accesses the primary menu and can choose the Course option, Event option or choose the Exit option to leave the application. 
+6) the student/user chooses the course option and then accesses the second menu which can choose the List Course option or Add course option. 
+
+**List Course option:**
+1) the application displays a table showing all course information that exists recorded in the system owned by the user logged in. If the user double click in one row the application allows edit or delete the course information.  
+It is also available in this table the option to Add new course information.
+2) the application displays an error message if the user does not choose one row to edit or delete the course information.
+3) the student/user selects the course information to be deleted and then clicks on the delete button.  
+4) the application requires a confirmation to delete the course information. It will be displayed a combo-box to the user confirms.  
+
+**Add course option:**
+1) the application requires the Course Name field to be filled and the application displays an error message if the course name field is blank.
+2) the application optionally allows informing the course instructor name.
+3) the application optionally allows informing the course start and end date. 
+4) the application validates the start date and end date if the date is not valid the application displays an error message.
+5) the student/user clicks on Add button to save the new course information.
+6) The application creates automatically one CourseID for the new course information.
+
+
+
+Priority: High, it is a primary function of the application
+
+Channel to the actor: Browser and internet connection
+
+When available: Second Sprint
+
+Prototype: 
+
+![Register Screen](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs/Course List component%20Screen.png)
+![Register Screen](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs/Course Add component%20Screen.png)
+
+
+
 PS.: The graphical representation of the use cases are stored in https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs 
