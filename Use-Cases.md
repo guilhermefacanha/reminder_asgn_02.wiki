@@ -118,10 +118,8 @@ Channel to the actor: Browser and internet connection
 When available: Second Sprint
 
 Prototype: 
-
-![Register Screen](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs/Course List component%20Screen.png)
-![Register Screen](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs/Course Add component%20Screen.png)
-
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs/Course List component.png)
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs/Course Add component.png)
 
 
 PS.: The graphical representation of the use cases are stored in https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs 
