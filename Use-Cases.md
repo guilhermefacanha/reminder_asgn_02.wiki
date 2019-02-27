@@ -111,13 +111,14 @@ It is also available in this table the option to Add new course information.
 
 
 
-Priority: High, it is a primary function of the application
+**Priority:** High, it is a primary function of the application
 
-Channel to the actor: Browser and internet connection
+**Channel to the actor:** Browser and internet connection
 
-When available: Second Sprint
+**When available:** Second Sprint
 
-Prototype: 
+**Prototype:** 
+
 ![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs/Course List component.png)
 ![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs/Course Add component.png)
 
