@@ -37,5 +37,20 @@
 |   | Design course and event screen|
 
 
-
+| **Date**    | Fev 26, 2019 |
+| ---------- | ---------- |
+| **Location** | Douglas College |
+|     |    |
+| **Present** | **joao , Guilherme, Marla** |
+|  1 | Weekly´s  Objectives|
+|   | Refine design course and event screen|
+|   | Testing |
+|   |  |
+|   | |
+|  2 |  Obstacles|
+|   | |
+|   | |
+|  3 | Coming weeks objectives|
+|   |  refactoring  |
+|   |  Iteration3 |
   
