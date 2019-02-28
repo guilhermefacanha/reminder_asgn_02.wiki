@@ -119,8 +119,10 @@ It is also available in this table the option to Add new course information.
 
 **Prototype:** 
 
-![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs/Course List component.png)
-![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs/Course Add component.png)
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration2/Docs/CourseList.png)
+
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration2/Docs/Addcourse.png)
+
 
 ----------------------------------------------------------------------------------
 
@@ -168,7 +170,8 @@ Student/User
 
 **Prototype: **
 
-![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs/Event List component.png)
-![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs/Event Add component.png)
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration2/Docs/EventList.png)
+
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration2/Docs/AddEvent.png)
 
 PS.: The graphical representation of the use cases are stored in https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration1/Docs 
