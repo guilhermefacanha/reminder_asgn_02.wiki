@@ -59,3 +59,4 @@ Iteration2
 **2. Ratio of errors to defects**
 
 **3. Having all deliverables on their due date**
+   It was opened 7 tasks and all the tasks were finished before the Iteration2 deadline. 
