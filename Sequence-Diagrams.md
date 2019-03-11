@@ -4,8 +4,6 @@
 
 **1. Sequence Login Diagram**
 
-
-
 **2. Sequence Register Diagram**
 
 **3. Sequence Course Diagram**
