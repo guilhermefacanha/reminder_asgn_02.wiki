@@ -33,9 +33,8 @@
 |   | |
 |   | |
 |  3 | Coming weeks objectives|
-|   | create contrains in the database |
+|   | create constraints in the database |
 |   | Design course and event screen|
-
 
 | **Date**    | Fev 26, 2019 |
 | ---------- | ---------- |
@@ -54,3 +53,22 @@
 |   |  refactoring  |
 |   |  Iteration3 |
   
+
+| **Date**    | Mar 11, 2019 |
+| ---------- | ---------- |
+| **Location** | Douglas College |
+|     |    |
+| **Present** | **joao , Guilherme, Marla** |
+|  1 | Weekly´s  Objectives|
+|   | Create sequence use cases documentation|
+|   | Update component Diagram documentation |
+|   | create state machine documentation |
+|   | |
+|  2 |  Obstacles|
+|   | |
+|   | |
+|  3 | Coming weeks objectives|
+|   |  Iteration3 |
+|   |  |
+  
+
