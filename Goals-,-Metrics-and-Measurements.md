@@ -57,6 +57,7 @@ Iteration2
     Response time (sample 3) 67sec 
    
 **2. Ratio of errors to defects**
+     It was corrected 9 bugs 
 
 **3. Having all deliverables on their due date**
    It was opened 7 tasks and all the tasks were finished before the Iteration2 deadline. 
