@@ -32,4 +32,11 @@
 |  Add, modify, delete and read Event attributes | EventType and Course |
 |  Ensure an Event is attached to a Course, and thus, a User | |
 
+| **Class Notification**     ||
+| ---------- | ---------- |
+| **Description** | The notification class manipulates all the information related to notify an event|
+|     |    |
+| **Responsibility** | **Collaborator** |
+|  Add, modify, delete and read notification attributes  | Event |
+|  Ensure a notification is attached to an event of a course, and thus, a User | |
   
