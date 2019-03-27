@@ -34,7 +34,7 @@
 
 | **Class Notification**     ||
 | ---------- | ---------- |
-| **Description** | The notification class manipulates all the information related to notify an event|
+| **Description** | The notification class manipulates all the information related to notifying an event for the user|
 |     |    |
 | **Responsibility** | **Collaborator** |
 |  Add, modify, delete and read notification attributes  | Event |
