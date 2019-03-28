@@ -88,6 +88,6 @@ Iteration3
 
 **3. Having all deliverables on their due date**
 
-   | **tasks planned**    | 7 |
+   | **tasks planned**    | 9 |
 | ---------- | ---------- |
 | **tasks executed** |  |
