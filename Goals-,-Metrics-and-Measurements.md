@@ -31,7 +31,7 @@
 
    * Method/Tools: Kanban
 
-
+-------------------------------- 
 Iteration2
 
 **1. Average response time lower than 5000ms**
@@ -57,11 +57,17 @@ Iteration2
     Response time (sample 3) 67sec 
    
 **2. Ratio of errors to defects**
--------------------------------- 
-| number of corrected bugs | 9 |
---------------------------------
-| number of corrected defects | 0 |
-----------------------------------
+
+| **number of corrected bugs**    | 9 |
+| ---------- | ---------- |
+| **number of corrected defects** | 0 |
+
+
 
 **3. Having all deliverables on their due date**
-   7 tasks was opened and all the tasks were finished prior to the iteration 2 deadline. 
+
+   | **tasks planned**    | 7 |
+| ---------- | ---------- |
+| **tasks executed** | 7 |
+
+   All the tasks were completed prior to the iteration 2 deadline. 
