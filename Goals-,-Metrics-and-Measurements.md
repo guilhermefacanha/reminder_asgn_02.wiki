@@ -66,8 +66,28 @@ Iteration2
 
 **3. Having all deliverables on their due date**
 
-   | **tasks planned**    | 7 |
+   | **tasks planned**    | 13 |
 | ---------- | ---------- |
-| **tasks executed** | 7 |
+| **tasks executed** | 13 |
 
    All the tasks were completed prior to the iteration 2 deadline. 
+
+
+-------------------------------- 
+Iteration3
+
+**1. Average response time lower than 5000ms**
+
+**2. Ratio of errors to defects**
+
+| **number of corrected bugs**    | 0 |
+| ---------- | ---------- |
+| **number of corrected defects** | 1 |
+
+
+
+**3. Having all deliverables on their due date**
+
+   | **tasks planned**    | 7 |
+| ---------- | ---------- |
+| **tasks executed** |  |
