@@ -121,9 +121,9 @@ It is also available in this table the option to Add new course information.
 
 **Prototype:** 
 
-![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration2/Docs/CourseList.png)
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/ListCourses.png)
 
-![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration2/Docs/Addcourse.png)
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/Addcourse.png)
 
 
 ----------------------------------------------------------------------------------
@@ -172,11 +172,11 @@ Student/User
 
 **Prototype: **
 
-![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration2/Docs/EventList.png)
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/ListEvents.png)
 
-![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration2/Docs/AddEvent.png)
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/AddEvent.png)
 
-PS.: The graphical representation of the use cases are stored in https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration2/Docs 
+PS.: The graphical representation of the use cases are stored in https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs 
 
 ----------------------------------------------------------------------------------
 
@@ -219,8 +219,8 @@ the student/user accesses the primary menu and then can choose the Course option
 
 **Prototype: **
 
-![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration2/Docs/NotificationList.png)
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/ListNotifications.png)
 
-![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration2/Docs/Notification.png)
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/AddNotification.png)
 
 PS.: The graphical representation of the use cases are stored in https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs 
