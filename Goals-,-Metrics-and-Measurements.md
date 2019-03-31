@@ -80,7 +80,7 @@ Iteration3
 
 **2. Ratio of errors to defects**
 
-| **number of corrected bugs**    | 0 |
+| **number of corrected bugs**    | 3 |
 | ---------- | ---------- |
 | **number of corrected defects** | 1 |
 
