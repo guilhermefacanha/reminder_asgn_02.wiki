@@ -25,9 +25,7 @@
 **Role:** Systems Analyst, Q&A
 
 **Assignments:** 
-* Implement database design.
 * Produce documentation.
-* Perform functional tests on the system.
 * Design and helps to implement user interface.
 * Assists to implement backend methods and functionalities.
 * Assists to implement methods and functionalities for data retrieval.
