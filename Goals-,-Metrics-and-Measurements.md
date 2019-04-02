@@ -32,44 +32,24 @@
    * Method/Tools: Kanban
 
 -------------------------------- 
-Iteration2
+
 
 **1. Average response time lower than 5000ms**
- ![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/MeasurementOFLogin)
+
+
+ ![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/MeasurementOFLogin.png)
+
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/MeasurementOFRegister.png)
  
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/MeasurementofOtherUseCases.png)   
+
+**2. Ratio of errors to defects**
+
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/DefectsBugs.png)
+
+
+**3. Having all deliverables on their due date**
+
+ ![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/NumberOfTasks.png)
+
    
-**2. Ratio of errors to defects**
-
-| **number of corrected bugs**    | 9 |
-| ---------- | ---------- |
-| **number of corrected defects** | 0 |
-
-
-
-**3. Having all deliverables on their due date**
-
-   | **tasks planned**    | 13 |
-| ---------- | ---------- |
-| **tasks executed** | 13 |
-
-   All the tasks were completed prior to the iteration 2 deadline. 
-
-
--------------------------------- 
-Iteration3
-
-**1. Average response time lower than 5000ms**
-
-**2. Ratio of errors to defects**
-
-| **number of corrected bugs**    | 3 |
-| ---------- | ---------- |
-| **number of corrected defects** | 1 |
-
-
-
-**3. Having all deliverables on their due date**
-
-   | **tasks planned**    | 9 |
-| ---------- | ---------- |
-| **tasks executed** |  |
