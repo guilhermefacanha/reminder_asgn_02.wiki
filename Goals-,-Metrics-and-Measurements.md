@@ -4,7 +4,7 @@
 
    * Metric      : Average response time. 
 
-   * Measurement : Average time in seconds that the user send a request and get a response.
+   * Measurement : Average time in seconds that the user sends a request and get a response.
 
    * Method/Tools: Functional testing
 
@@ -13,13 +13,13 @@
 
    * Metric      :  Amount of errors vs amount of defects
 
-   * Measurement :  Total number of errors and total number of defects that occurred in one sprint 
+   * Measurement :  Total number of errors and the total number of defects that occurred in one sprint 
 
    * Method/Tools:  Github
 
 
    ps.: An error is a bug that will be discovered and handled before the software is released.
-        An defect is a bug that will be discovered and handled after the software is released
+        A defect is a bug that will be discovered and handled after the software is released
 
 
 
@@ -36,25 +36,7 @@ Iteration2
 
 **1. Average response time lower than 5000ms**
 
-    Reminder login: 
-    Response time (sample 1) 96sec 
-    Response time (sample 2) 98sec              
-    Response time (sample 3) 97sec 
-
-    Reminder Register: 
-    Response time (sample 1) 81sec 
-    Response time (sample 2) 83sec 
-    Response time (sample 3) 85sec 
-
-    Reminder Course List:
-    Response time (sample 1) 65sec 
-    Response time (sample 2) 57sec 
-    Response time (sample 3) 63sec 
-      
-    Reminder Event List:
-    Response time (sample 1) 61sec 
-    Response time (sample 2) 66sec 
-    Response time (sample 3) 67sec 
+ ![](MeasurementOFLogin)
    
 **2. Ratio of errors to defects**
 
