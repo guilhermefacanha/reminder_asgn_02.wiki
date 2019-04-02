@@ -39,11 +39,13 @@
 
  ![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/MeasurementOFLogin.png)
 
+  
 
-![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/MeasurementOfRegister.png)
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/measurementOfRegister.png)
 
- 
-![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/MeasurementofOtherUseCases.png)   
+   
+
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/measurementofOtherUseCases.png)   
 
 **2. Ratio of errors to defects**
 
