@@ -39,7 +39,9 @@
 
  ![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/MeasurementOFLogin.png)
 
-![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/MeasurementOFRegister.png)
+
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/MeasurementOfRegister.png)
+
  
 ![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/MeasurementofOtherUseCases.png)   
 
