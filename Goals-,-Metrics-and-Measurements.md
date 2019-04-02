@@ -35,7 +35,7 @@
 Iteration2
 
 **1. Average response time lower than 5000ms**
-
+ ![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/MeasurementOFLogin)
  
    
 **2. Ratio of errors to defects**
