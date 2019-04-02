@@ -36,7 +36,7 @@ Iteration2
 
 **1. Average response time lower than 5000ms**
 
- ![](MeasurementOFLogin)
+ 
    
 **2. Ratio of errors to defects**
 
