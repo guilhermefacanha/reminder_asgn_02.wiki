@@ -211,6 +211,9 @@ the student/user accesses the primary menu and then can choose the Course option
 4)the student/user clicks on Add button to save the new notification information.
 5)the application creates automatically one notificationID for the new notification information associated with an event/course.
 
+**Secondary actor:** reminder web
+ There will be a component that will be responsible for forwarding to the user a reminder about the upcoming event by email. This application will be on the Internet and will check every 10 minutes if there is a new notification to be sent to the users.
+
 **Priority:** High, it is an important functionality of the application
 
 **Channel to the Actor:** Browser and internet connection
