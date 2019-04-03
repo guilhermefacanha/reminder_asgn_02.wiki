@@ -227,4 +227,7 @@ There will be a component that will be responsible for forwarding to the user a 
 
 ![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/AddNotification.png)
 
+
+![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/EmailreminderWeb.png)
+
 PS.: The graphical representation of the use cases are stored in https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs 
