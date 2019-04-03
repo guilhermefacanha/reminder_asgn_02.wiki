@@ -8,7 +8,7 @@ To run the program the only requirement is to have Java installed. If you want t
 
 **Download Instructions:**
 The program is a standalone application written in Java. You can download the executable in:
-[reminder.jar](https://guilhermefacanha.github.io/reminder_asgn_02/deploy/reminder-1.3.jar)
+[reminder-1.3.jar](https://guilhermefacanha.github.io/reminder_asgn_02/deploy/reminder-1.3.jar)
 
 To execute the program directly double click the reminder.jar downloaded file.
 
