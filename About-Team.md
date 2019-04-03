@@ -4,7 +4,7 @@
 
 **Guilherme Facanha #300294067**
 
-**Role:** Backend Developer
+**Role:** Technical Lead and Backend Developer
 
 **Assignments:**
 * Implement methods and functionalities for business logic.
@@ -26,7 +26,7 @@
 
 **Assignments:** 
 * Produce documentation.
-* Design and helps to implement user interface.
-* Assists to implement backend methods and functionalities.
-* Assists to implement methods and functionalities for data retrieval.
+* Design and helps to implement the user interface.
+* Assist in implementing backend methods and functionalities.
+
 
