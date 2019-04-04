@@ -1,6 +1,6 @@
 **_# GOALS_**
   
-**1. Average response time lower than 5000ms**
+**1. Average response time up to 5000ms**
 
    * Metric      : Average response time. 
 
