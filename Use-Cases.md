@@ -230,7 +230,7 @@ There will be a component that will be responsible for forwarding to the user a 
 
 ----------------------------------------------------------------------------------
 
-*Use case Web Scheduler SMTP Notification**
+**Use case Web Scheduler SMTP Notification**
 
 **Primary actor:** Reminder
 
