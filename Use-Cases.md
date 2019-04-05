@@ -179,6 +179,7 @@ Student/User
 PS.: The graphical representation of the use cases are stored in https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs 
 
 ----------------------------------------------------------------------------------
+**Iteration 3:**
 
 **Use case Notification**
 
@@ -211,7 +212,7 @@ the student/user accesses the primary menu and then can choose the Course option
 4)the student/user clicks on Add button to save the new notification information.
 5)the application creates automatically one notificationID for the new notification information associated with an event/course.
 
-**Secondary actor:** reminder web
+**Secondary actor:** Web Scheduler SMTP Notification
 
 There will be a component that will be responsible for forwarding to the user a reminder about the upcoming event by email. This application will be on the Internet and will check every 10 minutes if there is a new notification to be sent to the users.
 
@@ -235,7 +236,7 @@ There will be a component that will be responsible for forwarding to the user a 
 
 **The goal in context:** The reminder Web notifies the user by email the upcoming event.
 
-**Preconditions:** The architecture of the system must be available such as basic interfaces, database, TomCat Web server. 
+**Preconditions:** The architecture of the system must be available such as basic interfaces, database and TomCat Web server. 
 
 **Scenario:**
 
