@@ -227,6 +227,28 @@ There will be a component that will be responsible for forwarding to the user a 
 
 ![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/AddNotification.png)
 
+----------------------------------------------------------------------------------
+
+*Use case Web Scheduler SMTP Notification**
+
+**Primary actor:** Reminder
+
+**The goal in context:** The reminder Web notifies the user by email the upcoming event.
+
+**Preconditions:** The architecture of the system must be available such as basic interfaces, database, TomCat Web server. 
+
+**Scenario:**
+
+1)  The Reminder Web access the reminder database and search all the notifications that have not yet been sent.
+2)  The application every 10 minutes sends the notification to the user by email.
+
+**Priority:** High, it is an important functionality of the application
+
+**Channel to the Actor:** Web Server and internet connection
+
+**When available:** Third Sprint
+
+**Prototype: **
 
 ![](https://github.com/guilhermefacanha/reminder_asgn_02/blob/iteration3/Docs/EmailreminderWeb.png)
 
