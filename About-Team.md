@@ -13,7 +13,7 @@
 
 **João Vitor Wilke Silva #300278748**
 
-**Role:** Frontend Developer 
+**Role:** Junior Developer 
 
 **Assignments:** 
 * Implement user interface.
@@ -22,7 +22,7 @@
 
 **Marla Vigario #300296166**
 
-**Role:** Systems Analyst, Q&A
+**Role:** Systems Analyst and Junior Developer
 
 **Assignments:** 
 * Produce documentation.
